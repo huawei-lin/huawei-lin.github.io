@@ -5,35 +5,123 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Huawei Lin | 林华伟</title>
 
-    <meta name="description" content="Huawei Lin is a Ph.D. Candidate at Rochester Institute of Technology (RIT), specializing in LLMs, GenAI, and Trustworthy ML. Previously at Amazon and ByteDance.">
-    <meta name="keywords" content="Huawei Lin, 林华伟, RIT, Rochester Institute of Technology, Ph.D., Computer Science, LLM, Large Language Models, GenAI, Computer Vision, Machine Learning">
+    <meta name="description" content="Huawei Lin (林华伟) holds a Ph.D. from RIT and is an incoming Research Scientist at ByteDance, researching LLM agents, RL, efficient LLMs, and trustworthy AI.">
+    <meta name="keywords" content="Huawei Lin, 林华伟, ByteDance, Research Scientist, RIT, Rochester Institute of Technology, Ph.D., LLM Agents, Self-evolving Agents, Agent Memory, Reinforcement Learning, Efficient LLMs, Trustworthy AI, AI Security, Training Data Attribution, Large Language Models, Machine Learning">
     <meta name="author" content="Huawei Lin">
-    <meta property="og:title" content="Huawei Lin | Ph.D. Candidate at RIT">
-    <meta property="og:description" content="Researcher in GenAI, Agents, and Trustworthy ML. Ph.D. Candidate at Rochester Institute of Technology.">
-    <meta property="og:image" content="https://huawei-lin.github.io/assets/avatar.jpg">
-    <meta property="og:url" content="https://huawei-lin.github.io/">
-    <meta property="og:type" content="website">
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+    <link rel="canonical" href="https://huaweilin.net/">
+    <link rel="alternate" type="text/markdown" href="https://huaweilin.net/llms.txt" title="LLM-friendly summary">
+
+    <meta property="og:title" content="Huawei Lin | Incoming Research Scientist at ByteDance">
+    <meta property="og:description" content="Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT); incoming Research Scientist at ByteDance.">
+    <meta property="og:image" content="https://huaweilin.net/assets/avatar.jpg">
+    <meta property="og:url" content="https://huaweilin.net/">
+    <meta property="og:type" content="profile">
+    <meta property="og:site_name" content="Huawei Lin">
+    <meta property="og:locale" content="en_US">
+
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="Huawei Lin | Incoming Research Scientist at ByteDance">
+    <meta name="twitter:description" content="Ph.D. from RIT; incoming Research Scientist at ByteDance researching LLM agents, reinforcement learning, efficient LLMs, and trustworthy AI.">
+    <meta name="twitter:image" content="https://huaweilin.net/assets/avatar.jpg">
 
     <meta name="baidu-site-verification" content="codeva-BMYgQjavhX" />
 
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "ProfilePage",
+                "@id": "https://huaweilin.net/#profilepage",
+                "url": "https://huaweilin.net/",
+                "name": "Huawei Lin | 林华伟",
+                "mainEntity": {
+                    "@id": "https://huaweilin.net/#person"
+                }
+            },
+            {
+                "@type": "Person",
+                "@id": "https://huaweilin.net/#person",
+                "name": "Huawei Lin",
+                "alternateName": "林华伟",
+                "url": "https://huaweilin.net/",
+                "image": "https://huaweilin.net/assets/avatar.jpg",
+                "jobTitle": "Incoming Research Scientist",
+                "description": "Incoming Research Scientist at ByteDance focusing on self-evolving agents, agent memory, and agentic databases. Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT), advised by Prof. Weijie Zhao.",
+                "affiliation": {
+                    "@type": "Organization",
+                    "name": "ByteDance"
+                },
+                "alumniOf": {
+                    "@type": "CollegeOrUniversity",
+                    "name": "Rochester Institute of Technology",
+                    "sameAs": "https://www.rit.edu/"
+                },
+                "knowsAbout": [
+                    "Large Language Models",
+                    "LLM Agents",
+                    "Self-evolving Agents",
+                    "Agent Memory",
+                    "Multimodal Agents",
+                    "Reinforcement Learning",
+                    "Efficient LLMs",
+                    "Trustworthy AI",
+                    "AI Security",
+                    "Training Data Attribution"
+                ],
+                "sameAs": [
+                    "https://scholar.google.com/citations?user=I7IRPbcAAAAJ&hl=en",
+                    "https://github.com/huawei-lin",
+                    "https://www.linkedin.com/in/huaweilin/",
+                    "https://huaweilin.blog"
+                ]
+            }
+        ]
+    }
+    </script>
+
+    <script>
+        (() => {
+            const stored = localStorage.getItem('theme');
+            const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+            const theme = stored === 'dark' || stored === 'light' ? stored : prefersDark ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
     <link rel="icon" href="./assets/avatar.jpg" type="image/jpeg">
 
     <style>
         /* --- Global Variables --- */
         :root {
+            color-scheme: light;
             --bg-color: #ffffff;
+            --bg-subtle: #f9fafb;
+            --bg-elevated: #f3f4f6;
+            --bg-nav: rgba(255, 255, 255, 0.96);
             --card-bg: #ffffff;
             --text-primary: #111827;
+            --text-body: #374151;
             --text-secondary: #4b5563;
+            --text-muted: #6b7280;
             --link-color: #2563eb;
             --link-hover: #1e40af;
             --border-color: #e5e7eb;
+            --border-strong: #d1d5db;
+            --border-subtle: #eeeeee;
+            --avatar-border: #ffffff;
+            --shadow-avatar: 0 4px 12px rgba(0, 0, 0, 0.1);
+            --shadow-nav: 0 1px 2px rgba(0, 0, 0, 0.03);
+            --footer-color: #9ca3af;
+            --danger-color: #dc2626;
+            --nav-height: 58px;
+            --max-width: 1060px;
+            --prose-width: 720px;
             --sidebar-width: 220px;
-            --gap-size: 80px;
+            --page-gutter: 24px;
 
             /* Color Definitions */
             --color-arxiv: #dc2626;
@@ -42,6 +130,34 @@
             --color-cv: #7c3aed;
             /* Lighter blue for titles */
             --link-light-blue: #5794e3;
+        }
+
+        [data-theme="dark"] {
+            color-scheme: dark;
+            --bg-color: #0d1117;
+            --bg-subtle: #18202c;
+            --bg-elevated: #1e2736;
+            --bg-nav: rgba(13, 17, 23, 0.88);
+            --card-bg: #131922;
+            --text-primary: #e6edf3;
+            --text-body: #c9d1d9;
+            --text-secondary: #9aa5b4;
+            --text-muted: #768390;
+            --link-color: #60a5fa;
+            --link-hover: #93c5fd;
+            --border-color: #232d3b;
+            --border-strong: #324054;
+            --border-subtle: #232d3b;
+            --avatar-border: #1e2736;
+            --shadow-avatar: 0 4px 16px rgba(0, 0, 0, 0.45);
+            --shadow-nav: 0 1px 2px rgba(0, 0, 0, 0.25);
+            --footer-color: #768390;
+            --danger-color: #f87171;
+            --link-light-blue: #79b8ff;
+        }
+
+        *, *::before, *::after {
+            box-sizing: border-box;
         }
 
         body {
@@ -53,13 +169,14 @@
             margin: 0;
             padding: 0;
             font-size: 16px;
+            transition: background-color 0.18s ease, color 0.18s ease;
         }
 
         /* Link Styles */
         a {
             text-decoration: none;
             color: var(--link-color);
-            transition: all 0.2s;
+            transition: color 0.15s, border-color 0.15s, background-color 0.15s;
         }
         a:hover {
             text-decoration: underline;
@@ -73,17 +190,21 @@
         .compact-list { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 0.85rem; }
         .compact-list .year {
             font-family: 'JetBrains Mono', monospace;
-            color: #111;
+            color: var(--text-primary);
             font-weight: 600;
         }
-        .compact-list .desc { color: #4b5563; }
+        .compact-list .desc { color: var(--text-secondary); }
 
         .container {
-            display: flex;
-            max-width: 1100px;
+            display: grid;
+            grid-template-columns: var(--sidebar-width) minmax(0, var(--prose-width));
+            justify-content: space-between;
+            align-items: start;
+            gap: 56px;
+            width: 100%;
+            max-width: var(--max-width);
             margin: 0 auto;
-            padding: 50px 30px;
-            gap: var(--gap-size);
+            padding: calc(var(--nav-height) + 36px) var(--page-gutter) 50px;
         }
 
         /* --- Top Navigation Bar --- */
@@ -92,46 +213,93 @@
             top: 0;
             left: 0;
             right: 0;
-            height: 60px;
-            background: rgba(255, 255, 255, 0.98);
+            height: var(--nav-height);
+            background: var(--bg-nav);
             backdrop-filter: blur(10px);
-            border-bottom: 1px solid #e5e7eb;
+            -webkit-backdrop-filter: blur(10px);
+            border-bottom: 1px solid var(--border-color);
             z-index: 1000;
-            box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+            box-shadow: var(--shadow-nav);
+            transition: background-color 0.18s ease, border-color 0.18s ease;
         }
 
         .nav-content {
-            max-width: 1100px;
+            width: 100%;
+            max-width: var(--max-width);
             margin: 0 auto;
             height: 100%;
-            padding: 0 30px;
+            padding: 0 var(--page-gutter);
             display: flex;
             align-items: center;
+            justify-content: space-between;
+            gap: 16px;
         }
 
         .nav-name {
             font-size: 1.1rem;
             font-weight: 700;
-            color: #111;
+            color: var(--text-primary);
             font-family: 'Plus Jakarta Sans', sans-serif;
+            text-decoration: none;
+        }
+        .nav-name:hover {
+            color: var(--text-primary);
+            text-decoration: none;
         }
 
-        /* --- Layout Adjustments for Top Bar --- */
-        .container {
-            margin-top: 45px;
-            padding-top: 40px;
+        .nav-actions {
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
 
-        .sidebar {
-            top: 85px !important;
+        .nav-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            padding: 6px 11px;
+            border-radius: 6px;
+            font-size: 0.9rem;
+            font-weight: 500;
+            color: var(--text-secondary);
+            text-decoration: none;
+            transition: color 0.15s, background-color 0.15s;
         }
+        .nav-link:hover {
+            color: var(--text-primary);
+            background: var(--bg-elevated);
+            text-decoration: none;
+        }
+
+        .icon-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 34px;
+            height: 34px;
+            padding: 0;
+            border-radius: 6px;
+            border: 1px solid var(--border-color);
+            background: var(--bg-color);
+            color: var(--text-secondary);
+            cursor: pointer;
+            transition: border-color 0.15s, color 0.15s, background-color 0.15s;
+        }
+        .icon-btn:hover {
+            color: var(--text-primary);
+            border-color: var(--border-strong);
+            background: var(--bg-subtle);
+        }
+
+        .icon-sun { display: none; }
+        [data-theme="dark"] .icon-sun { display: block; }
+        [data-theme="dark"] .icon-moon { display: none; }
 
         /* --- Sidebar --- */
         .sidebar {
             width: var(--sidebar-width);
-            flex-shrink: 0;
             position: sticky;
-            top: 40px;
+            top: calc(var(--nav-height) + 36px);
             height: fit-content;
             text-align: center;
         }
@@ -143,84 +311,95 @@
         }
 
         .avatar {
-            width: 150px;
-            height: 150px;
+            width: 146px;
+            height: 146px;
+            display: block;
             border-radius: 50%;
             object-fit: cover;
-            box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-            border: 3px solid #fff;
-            transition: transform 0.3s ease;
+            box-shadow: var(--shadow-avatar);
+            border: 3px solid var(--avatar-border);
+            transition: transform 0.3s ease, border-color 0.18s ease;
         }
         .avatar:hover { transform: scale(1.05) rotate(2deg); }
 
         .sidebar h1 {
-            font-size: 1.6rem;
+            font-size: 1.55rem;
             font-weight: 700;
-            margin: 0 0 5px 0;
-            color: #000;
+            letter-spacing: -0.02em;
+            margin: 0 0 6px 0;
+            color: var(--text-primary);
         }
 
         .sidebar-role {
             font-size: 0.85rem;
             color: var(--text-secondary);
-            margin-bottom: 20px;
-            line-height: 1.4;
+            margin-bottom: 18px;
+            line-height: 1.45;
         }
 
         .contact-list {
             list-style: none;
             padding: 0;
+            margin: 0 auto;
+            width: fit-content;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
             font-size: 0.85rem;
             text-align: left;
-            margin-left: 5px;
         }
 
         .contact-list li {
             display: flex;
             align-items: center;
-            margin-bottom: 8px;
+            gap: 9px;
             color: var(--text-secondary);
         }
 
-        .contact-list i {
-            width: 20px;
-            text-align: center;
-            margin-right: 8px;
-            font-size: 1rem;
+        .contact-list a {
+            color: inherit;
+            font-weight: 500;
         }
+        .contact-list a:hover {
+            color: var(--text-primary);
+            text-decoration: underline;
+        }
+
+        .contact-icon {
+            flex-shrink: 0;
+            width: 18px;
+            height: 18px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .contact-icon--location { color: #9ca3af; }
+        .contact-icon--mail { color: #4b5563; }
+        .contact-icon--linkedin { color: #0a66c2; }
+        .contact-icon--github { color: #181717; }
+        .contact-icon--scholar { color: #4285f4; }
+        .contact-icon--cv { color: #dc2626; }
+
+        [data-theme="dark"] .contact-icon--location { color: #768390; }
+        [data-theme="dark"] .contact-icon--mail { color: #c9d1d9; }
+        [data-theme="dark"] .contact-icon--linkedin { color: #38bdf8; }
+        [data-theme="dark"] .contact-icon--github { color: #e6edf3; }
+        [data-theme="dark"] .contact-icon--scholar { color: #60a5fa; }
+        [data-theme="dark"] .contact-icon--cv { color: #f87171; }
 
         /* --- Main Content --- */
         .main-content { flex-grow: 1; min-width: 0; }
 
         .intro-text {
             font-size: 0.98rem;
-            color: #374151;
+            color: var(--text-body);
             margin-bottom: 25px;
             text-align: justify;
             line-height: 1.7;
         }
         .intro-text p { margin-bottom: 0.8em; }
+        .intro-text b { color: var(--text-primary); }
 
-        .status-banner {
-            background: #fff1f2;
-            border: 1px solid #fda4af;
-            border-left: 4px solid #e11d48;
-            padding: 12px 18px;
-            border-radius: 6px;
-            margin-bottom: 40px;
-            font-size: 0.9rem;
-            line-height: 1.6;
-            color: #9f1239;
-            display: flex;
-            gap: 12px;
-            align-items: flex-start;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.02);
-        }
-        .status-icon {
-            flex: 0 0 auto;
-            font-size: 1rem;
-            line-height: 1.6;
-        }
 
         /* --- Section Header --- */
         .section-header {
@@ -229,7 +408,7 @@
             align-items: flex-end;
             margin-bottom: 15px;
             margin-top: 40px;
-            border-bottom: 1px solid #eee;
+            border-bottom: 1px solid var(--border-subtle);
             padding-bottom: 6px;
         }
         .section-header:first-of-type { margin-top: 0; }
@@ -237,8 +416,15 @@
         .section-title {
             font-size: 1.25rem;
             font-weight: 700;
-            color: #111;
+            color: var(--text-primary);
             margin: 0;
+        }
+
+        .subsection-title {
+            font-size: 1.3rem;
+            padding-bottom: 6px;
+            border-bottom: 1px solid var(--border-subtle);
+            margin: 4px 0 10px;
         }
 
         /* --- Animation --- */
@@ -271,7 +457,7 @@
             border-radius: 4px;
             transition: background 0.2s;
         }
-        .news-item:hover { background: #f3f4f6; }
+        .news-item:hover { background: var(--bg-elevated); }
 
         .news-date {
             font-family: 'JetBrains Mono', monospace;
@@ -281,12 +467,13 @@
             font-weight: 600;
         }
         .news-content { color: var(--text-secondary); }
+        .news-content b { color: var(--text-primary); }
         .news-hidden { display: none; }
         .hidden-item { display: none !important; }
 
         .show-more-btn {
-            background: white;
-            border: 1px solid #e5e7eb;
+            background: var(--bg-color);
+            border: 1px solid var(--border-color);
             color: var(--text-secondary);
             padding: 6px 12px;
             width: 100%;
@@ -295,9 +482,13 @@
             cursor: pointer;
             font-size: 0.85rem;
             font-weight: 500;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
             transition: all 0.2s;
         }
-        .show-more-btn:hover { background: #f9fafb; border-color: #d1d5db; color: #111; }
+        .show-more-btn:hover { background: var(--bg-subtle); border-color: var(--border-strong); color: var(--text-primary); }
 
         /* --- Publications Styles --- */
         #pub-list-view {
@@ -314,7 +505,7 @@
             margin-bottom: 12px;
         }
         .pub-list-ul b {
-            color: #111;
+            color: var(--text-primary);
             font-weight: 600;
         }
         .pub-list-link {
@@ -330,7 +521,7 @@
         .exp-list {
             position: relative;
             padding-left: 24px;
-            border-left: 1px solid #e5e7eb;
+            border-left: 1px solid var(--border-color);
             margin-left: 8px;
             display: flex;
             flex-direction: column;
@@ -348,10 +539,10 @@
             position: absolute;
             left: -29px;
             top: 7px;
-            width: 8px;
-            height: 8px;
+            width: 9px;
+            height: 9px;
             border-radius: 50%;
-            background-color: #ffffff;
+            background-color: var(--bg-color);
             border: 1px solid var(--link-color);
             box-shadow: none;
             z-index: 1;
@@ -359,7 +550,7 @@
         }
 
         /* Desktop Hover Rules */
-        @media (min-width: 851px) {
+        @media (min-width: 881px) {
             .exp-item:hover {
                 transform: translateY(-3px);
             }
@@ -383,7 +574,7 @@
         .exp-company-name {
             font-size: 1.15rem;
             font-weight: 700;
-            color: #111;
+            color: var(--text-primary);
             display: flex;
             align-items: center;
             gap: 10px;
@@ -392,7 +583,7 @@
         .exp-date {
             font-family: 'JetBrains Mono', monospace;
             font-size: 0.85rem;
-            color: #6b7280;
+            color: var(--text-muted);
             font-weight: 500;
             white-space: nowrap;
         }
@@ -414,49 +605,79 @@
 
         .exp-location {
             font-size: 0.85rem;
-            color: #6b7280;
+            color: var(--text-muted);
             font-style: italic;
         }
 
         .exp-desc {
             font-size: 0.9rem;
-            color: #4b5563;
+            color: var(--text-secondary);
             line-height: 1.6;
             margin-top: 6px;
         }
-        .exp-desc b { color: #111; }
+        .exp-desc b { color: var(--text-primary); }
         .exp-desc ul { margin: 6px 0 0 0; padding-left: 18px; }
         .exp-desc li { margin-bottom: 4px; }
 
         .bytedance-logo-svg svg, .amazon-logo, .szu-logo {
             width: 24px; height: 24px; vertical-align: middle; display: block;
         }
+        [data-theme="dark"] .szu-logo {
+            filter: brightness(1.65) saturate(1.1);
+        }
+
+        .text-danger { color: var(--danger-color); }
 
         /* --- Footer --- */
         .footer {
-            max-width: 1100px;
+            width: 100%;
+            max-width: var(--max-width);
             margin: 0 auto 20px;
-            padding: 0 30px 30px;
+            padding: 0 var(--page-gutter) 30px;
             font-size: 0.8rem;
-            color: #9ca3af;
+            color: var(--footer-color);
             text-align: center;
-            border-top: 1px solid #e5e7eb;
+            border-top: 1px solid var(--border-color);
         }
         .footer-text { margin-top: 12px; margin-bottom: 10px; }
 
         /* ========================================= */
         /* === MOBILE OPTIMIZATION (Overrides) === */
         /* ========================================= */
-        @media (max-width: 850px) {
+        @media (max-width: 880px) {
             /* Layout Resets */
-            .container { flex-direction: column; gap: 30px; padding: 30px 20px; }
-            .sidebar { width: 100%; position: static; border-bottom: 1px solid #eee; padding-bottom: 30px;}
+            .nav-content { padding: 0 var(--page-gutter); }
+            .container {
+                grid-template-columns: 1fr;
+                max-width: calc(var(--prose-width) + 2 * var(--page-gutter));
+                gap: 30px;
+                padding: calc(var(--nav-height) + 24px) var(--page-gutter) 40px;
+            }
+            .sidebar {
+                width: 100%;
+                position: static;
+                display: flex;
+                align-items: flex-start;
+                gap: 16px;
+                padding: 16px 18px;
+                border-radius: 12px;
+                background: var(--card-bg);
+                border: 1px solid var(--border-color);
+                box-shadow: var(--shadow-nav);
+                text-align: left;
+            }
+            .avatar-container { flex-shrink: 0; margin-bottom: 0; }
+            .avatar { width: 64px; height: 64px; border-width: 2px; }
+            .sidebar-info { min-width: 0; flex: 1; }
+            .sidebar h1 { font-size: 1.15rem; margin-bottom: 4px; }
+            .sidebar-role { font-size: 0.84rem; margin-bottom: 10px; }
+            .contact-list { width: auto; margin: 0; flex-flow: row wrap; gap: 6px 14px; }
 
             /* Ensure grid-2-col stacks on mobile */
             .grid-2-col { grid-template-columns: 1fr; gap: 30px; }
 
             .news-item { display: flex; flex-direction: column; gap: 2px; }
-            .news-date { text-align: left; width: 100%; color: #6b7280; margin-bottom: 2px; }
+            .news-date { text-align: left; width: 100%; color: var(--text-muted); margin-bottom: 2px; }
             /* Fix Horizontal Alignment for Experience Header */
             .exp-header, .exp-sub-header {
                 flex-direction: column;
@@ -486,7 +707,24 @@
 
 <nav class="top-nav">
     <div class="nav-content">
-        <span class="nav-name">Huawei Lin | 林华伟</span>
+        <a href="#" class="nav-name">Huawei Lin | 林华伟</a>
+        <div class="nav-actions">
+            <a href="https://huaweilin.blog" target="_blank" rel="noopener noreferrer" class="nav-link">
+                Blog
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M7 17L17 7M7 7h10v10"></path>
+                </svg>
+            </a>
+            <button type="button" id="theme-toggle-btn" class="icon-btn" aria-label="Toggle color theme" title="Toggle light / dark theme">
+                <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="4"></circle>
+                    <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                </svg>
+                <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                </svg>
+            </button>
+        </div>
     </div>
 </nav>
 
@@ -497,45 +735,96 @@
             <img src="./assets/avatar.jpg" alt="Huawei Lin" class="avatar">
         </div>
 
-        <h1>Huawei Lin</h1>
-        <div class="sidebar-role">
-            Ph.D. Candidate<br>
-            Rochester Institute of Technology
-        </div>
+        <div class="sidebar-info">
+            <h1>Huawei Lin</h1>
+            <div class="sidebar-role">
+                Incoming Research Scientist<br>
+                ByteDance
+            </div>
 
-        <ul class="contact-list">
-            <li><i class="fas fa-map-marker-alt" style="color: #ababab;"></i> Rochester, NY</li>
-            <li><i class="fas fa-envelope" style="color: #333;"></i> huaweilin.cs AT gmail.com</li>
-            <li><i class="fab fa-linkedin" style="color: #0a66c2;"></i> <a href="https://www.linkedin.com/in/huaweilin/" style="color: inherit">LinkedIn</a></li>
-            <li><i class="fab fa-github" style="color: #181717;"></i> <a href="https://github.com/huawei-lin" style="color: inherit">Github</a></li>
-            <li><i class="fas fa-graduation-cap" style="color: #4285f4;"></i> <a href="https://scholar.google.com/citations?user=I7IRPbcAAAAJ&hl=en" style="color: inherit">Google Scholar</a></li>
-            <li><i class="fas fa-file-pdf" style="color: #cc0000;"></i> <a href="https://drive.google.com/file/d/18xKzvnbkC4ZS7h3TAZIDJ3zHus1fwi6l/view?usp=sharing" style="color: inherit">Curriculum Vitae</a></li>
-        </ul>
+            <ul class="contact-list">
+            <li>
+                <span class="contact-icon contact-icon--location" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                </span>
+                <span>San Jose, CA</span>
+            </li>
+            <li>
+                <span class="contact-icon contact-icon--mail" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect width="20" height="16" x="2" y="4" rx="2"></rect>
+                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                    </svg>
+                </span>
+                <span>huaweilin.cs AT gmail.com</span>
+            </li>
+            <li>
+                <span class="contact-icon contact-icon--linkedin" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                        <rect width="4" height="12" x="2" y="9"></rect>
+                        <circle cx="4" cy="4" r="2"></circle>
+                    </svg>
+                </span>
+                <a href="https://www.linkedin.com/in/huaweilin/">LinkedIn</a>
+            </li>
+            <li>
+                <span class="contact-icon contact-icon--github" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path>
+                        <path d="M9 18c-4.51 2-5-2-7-2"></path>
+                    </svg>
+                </span>
+                <a href="https://github.com/huawei-lin">GitHub</a>
+            </li>
+            <li>
+                <span class="contact-icon contact-icon--scholar" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                        <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                    </svg>
+                </span>
+                <a href="https://scholar.google.com/citations?user=I7IRPbcAAAAJ&hl=en">Google Scholar</a>
+            </li>
+            <li>
+                <span class="contact-icon contact-icon--cv" aria-hidden="true">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"></path>
+                        <path d="M14 2v4a2 2 0 0 0 2 2h4"></path>
+                        <path d="M10 9H8"></path>
+                        <path d="M16 13H8"></path>
+                        <path d="M16 17H8"></path>
+                    </svg>
+                </span>
+                <a href="https://drive.google.com/file/d/18xKzvnbkC4ZS7h3TAZIDJ3zHus1fwi6l/view?usp=sharing">Curriculum Vitae</a>
+            </li>
+            </ul>
+        </div>
     </aside>
 
     <main class="main-content">
 
         <div class="intro-text">
             <p>
-                I am a Ph.D. Candidate (2022.08-) in Computing and Information Sciences at Rochester Institute of Technology (RIT), advised by Prof. <a href="https://www.cs.rit.edu/~wjz/">Weijie Zhao</a>. I previously interned at <b>ByteDance (AI Agents)</b> and <b>Amazon (Agents & Foundation Models)</b>. My research interests span <b>GenAI, Agents, LLMs, AI Security, and Scalable & Trustworthy Machine Learning</b>.
+                I am an <b>incoming Research Scientist at ByteDance</b>, where I will work on <b>self-evolving agents, agent memory, and agentic databases</b>. I received my Ph.D. in Computing and Information Sciences from <b>Rochester Institute of Technology (RIT)</b> in 2026, advised by Prof. <a href="https://www.cs.rit.edu/~wjz/">Weijie Zhao</a>. Previously, I interned at <b>ByteDance (AI Agents)</b> and <b>Amazon (Agents &amp; Foundation Models)</b>.
             </p>
             <p>
-                Prior to RIT, I worked as a Research Assistant at the Institute of Computer Vision (ICV), Shenzhen University, supervised by Prof. <a href="https://scholar.google.com/citations?user=AZ_y9HgAAAAJ&hl=en&oi=ao">Linlin Shen</a> (Honorary Professor at the University of Nottingham, UK). I received my B.S. degree in Computer Science and Technology in July 2021. During my undergraduate studies, I led a <b>National Innovation Project</b> funded by the Ministry of Education of China and received several <b>ACM-ICPC Medals</b>.
+                Prior to RIT, I worked as a Research Assistant at the Institute of Computer Vision (ICV), Shenzhen University, focusing on explainable AI and CNNs, supervised by Prof. <a href="https://scholar.google.com/citations?user=AZ_y9HgAAAAJ&hl=en&oi=ao">Linlin Shen</a>. I received my B.S. degree in Computer Science and Technology in July 2021.
             </p>
-        </div>
-
-        <div class="status-banner">
-            <div class="status-icon" aria-hidden="true">🔥</div>
-            <div>
-                I will join <b>ByteDance this fall as a Research Scientist</b>, focusing on <b>Self-evolving Agents and Agent Memory</b>.
-            </div>
+            <p>
+                My research focuses on <b>LLM agents</b> (self-evolving and multimodal agents), <b>reinforcement learning</b> for agents and reasoning, <b>efficient LLMs</b>, and <b>trustworthy AI</b> (AI security and training data attribution). I am always open to research collaborations, so feel free to reach out!
+            </p>
         </div>
 
         <div class="section-header">
-            <div class="section-title">News</div>
+            <h2 class="section-title">News</h2>
         </div>
 
         <div class="news-list" id="news-container">
+            <div class="news-item"><div class="news-date">Dec 2026</div><div class="news-content">I launched my personal blog at <a href="https://huaweilin.blog">huaweilin.blog</a> to share my thoughts and learnings as I start a new chapter! My earlier Chinese blog from undergrad on <a href="https://blog.csdn.net/qq_40861916">CSDN</a> has accumulated over 600K views.</div></div>
             <div class="news-item"><div class="news-date">Nov 2026</div><div class="news-content">Invited as a reviewer for ICML 2027.</div></div>
             <div class="news-item"><div class="news-date">Nov 2026</div><div class="news-content">We released <a href="https://arxiv.org/abs/2611.21605">ViRA</a>, visual reasoning agents for ultra-high-resolution images trained with Cross-Input Relative Policy Optimization (CrossRPO), which rewards an agent only when it reads the evidence instead of guessing from common sense. <a href="https://arxiv.org/abs/2611.21605">[Paper]</a>, <a href="https://github.com/huawei-lin/ViRA">[Code]</a>, <a href="https://huggingface.co/huaweilin/ViRA-9B">[ViRA-9B]</a>, <a href="https://huggingface.co/huaweilin/ViRA-27B">[ViRA-27B]</a>, <a href="https://huggingface.co/datasets/huaweilin/ViRA-Train">[Dataset]</a>, <a href="https://huggingface.co/datasets/huaweilin/ViRA-Bench">[Benchmark]</a> are available.</div></div>
             <div class="news-item"><div class="news-date">Oct 2026</div><div class="news-content">I successfully passed my Ph.D. dissertation defense! 🎓🎉</div></div>
@@ -546,7 +835,7 @@
             <div class="news-item"><div class="news-date">Jun 2026</div><div class="news-content">Invited as a reviewer for AAAI 2027.</div></div>
             <div class="news-item"><div class="news-date">May 2026</div><div class="news-content">We released <a href="https://arxiv.org/abs/2605.27366">MUSE-Autoskill</a>, a self-evolving agent framework that enables agents to create, remember, manage, and evaluate reusable skills for more capable long-horizon problem solving.</div></div>
             <div class="news-item"><div class="news-date">May 2026</div><div class="news-content">I will be attending CVPR 2026 from June 2 to June 8 to present our paper <a href="https://arxiv.org/abs/2412.08637">DMin</a>. Looking forward to meeting you!</div></div>
-            <div class="news-item"><div class="news-date">Mar 2026</div><div class="news-content">Invited as a reviewer for NeurIPS 2026. (<span style="color:red; font-weight:bold; text-decoration:underline;">Declined</span>, in protest of the <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Sanctioned%20Institutions,.ofac.treas.gov/" target="_blank">sanctioned institutions policy</a>; <b>science should have no borders; as a reviewer, my role is to serve science, not politics</b>).</div></div>
+            <div class="news-item"><div class="news-date">Mar 2026</div><div class="news-content">Invited as a reviewer for NeurIPS 2026. (<span class="text-danger" style="font-weight:bold; text-decoration:underline;">Declined</span>, in protest of the <a href="https://neurips.cc/Conferences/2026/MainTrackHandbook#:~:text=Sanctioned%20Institutions,.ofac.treas.gov/" target="_blank">sanctioned institutions policy</a>; <b>science should have no borders; as a reviewer, my role is to serve science, not politics</b>).</div></div>
             <div class="news-item"><div class="news-date">Feb 2026</div><div class="news-content">One paper is accepted by CVPR 2026 (Findings)! 🎉🎉🎉</div></div>
             <div class="news-item"><div class="news-date">Feb 2026</div><div class="news-content">Invited as a reviewer for KDD 2026.</div></div>
             <div class="news-item"><div class="news-date">Jan 2026</div><div class="news-content">One paper is accepted by ICLR 2026! 🎉🎉🎉</div></div>
@@ -576,10 +865,10 @@
             <div class="news-item"><div class="news-date">May 2023</div><div class="news-content">Our paper (<a href="https://dl.acm.org/doi/10.1145/3580305.3599420">Machine Unlearning in GBDT</a>) is accepted by KDD 2023! <a href="https://www.youtube.com/watch?v=4dQlNfnULVw">[Video]</a> <a href="https://drive.google.com/file/d/1US2ISzh62dzb4vCdkICU99_a1iZOPL-B/view?usp=sharing">[Poster]</a></div></div>
             <div class="news-item"><div class="news-date">Sep 2022</div><div class="news-content">Our paper (<a href="https://arxiv.org/abs/2207.02179">Activation Template Matching Loss</a>) is accepted by FG 2023!</div></div>
         </div>
-        <button class="show-more-btn" id="news-toggle-btn">Show More <i class="fas fa-chevron-down"></i></button>
+        <button class="show-more-btn" id="news-toggle-btn">Show More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
 
         <div class="section-header">
-            <div class="section-title">Selected Publications</div>
+            <h2 class="section-title">Selected Publications</h2>
         </div>
 
         <div id="pub-list-view">
@@ -626,7 +915,7 @@
         </div>
 
         <div class="section-header">
-            <div class="section-title">Tech Talks</div>
+            <h2 class="section-title">Tech Talks</h2>
         </div>
 
         <div class="news-list">
@@ -677,7 +966,7 @@
         </div>
 
         <div class="section-header">
-            <div class="section-title">Experience</div>
+            <h2 class="section-title">Experience</h2>
         </div>
 
         <div class="exp-list">
@@ -807,7 +1096,7 @@
 
         <div class="grid-2-col" style="margin-top: 50px;">
             <div>
-                <div class="section-title" style="font-size: 1.3rem; margin-top: 0; padding-bottom: 6px; border-bottom: 1px solid #eee; margin: 4px 0 10px;">Honors</div>
+                <h2 class="section-title subsection-title">Honors</h2>
                 <div class="compact-list">
                     <div class="year">2023</div><div class="desc">KDD Student Travel Award</div>
                     <div class="year">2020</div><div class="desc">Zhou Lian Scholarship (Top 0.005%)</div>
@@ -817,10 +1106,10 @@
                 </div>
             </div>
             <div>
-                <div class="section-title" style="font-size: 1.3rem; margin-top: 0; padding-bottom: 6px; border-bottom: 1px solid #eee; margin: 4px 0 10px;">Reviewer</div>
+                <h2 class="section-title subsection-title">Reviewer</h2>
                 <div class="compact-list">
                     <div class="year">2027</div><div class="desc">ICML, ICLR, AAAI</div>
-                    <div class="year">2026</div><div class="desc"><span style="color: red; text-decoration: line-through;">NeurIPS</span>, ICML, ICLR, KDD, AAAI, ACL Rolling</div>
+                    <div class="year">2026</div><div class="desc"><span class="text-danger" style="text-decoration: line-through;">NeurIPS</span>, ICML, ICLR, KDD, AAAI, ACL Rolling</div>
                     <div class="year">2025</div><div class="desc">NeurIPS, ICML, ICLR, KDD, ACL Rolling</div>
                     <div class="year">2024</div><div class="desc">KDD, ACL Rolling</div>
                     <div class="year">Journals</div><div class="desc">IEEE TDSC, IEEE TCSVT, IEEE Access</div>
@@ -866,10 +1155,20 @@
 
             // Update Button Text
             if (isExpanded) {
-                btn.innerHTML = 'Show Less <i class="fas fa-chevron-up"></i>';
+                btn.innerHTML = 'Show Less <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m18 15-6-6-6 6"></path></svg>';
             } else {
-                btn.innerHTML = 'Show More <i class="fas fa-chevron-down"></i>';
+                btn.innerHTML = 'Show More <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg>';
             }
+        }
+
+        // --- Theme Toggle Logic ---
+        const themeToggleBtn = document.getElementById('theme-toggle-btn');
+        if (themeToggleBtn) {
+            themeToggleBtn.addEventListener('click', function() {
+                const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', next);
+                localStorage.setItem('theme', next);
+            });
         }
 
         // Check if we even need the button

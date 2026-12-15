@@ -1,0 +1,44 @@
+# Huawei Lin (林华伟)
+
+> Incoming Research Scientist at ByteDance, focusing on self-evolving agents, agent memory, and agentic databases. Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT), 2026 (advised by Prof. Weijie Zhao).
+
+## Overview
+- **Name**: Huawei Lin (林华伟)
+- **Current Status**: Ph.D. graduate from Rochester Institute of Technology (RIT, 2026); Incoming Research Scientist at ByteDance
+- **Research Focus**: LLM agents (self-evolving and multimodal agents), reinforcement learning for agents and reasoning, efficient LLMs, and trustworthy AI (AI security and training data attribution)
+- **Contact**: `huaweilin.cs AT gmail.com`
+- **Location**: San Jose, CA
+
+## Profiles & Links
+- [Homepage](https://huaweilin.net/)
+- [Blog](https://huaweilin.blog/)
+- [Google Scholar](https://scholar.google.com/citations?user=I7IRPbcAAAAJ&hl=en)
+- [GitHub](https://github.com/huawei-lin)
+- [LinkedIn](https://www.linkedin.com/in/huaweilin/)
+- [Curriculum Vitae](https://drive.google.com/file/d/18xKzvnbkC4ZS7h3TAZIDJ3zHus1fwi6l/view?usp=sharing)
+
+## Education
+- **Ph.D. in Computing and Information Sciences**, Rochester Institute of Technology (RIT), 2022–2026. Advisor: [Prof. Weijie Zhao](https://www.cs.rit.edu/~wjz/).
+- **B.S. in Computer Science and Technology**, July 2021.
+
+## Industry & Research Experience
+- **ByteDance - AI Infra** (San Jose, CA) — Research Intern, Jan 2026 – Jun 2026. Built MUSE-Autoskill for self-evolving agents with skill creation, persistent skill memory, management, and evaluation.
+- **Amazon** (Bellevue, WA) — Applied Scientist Intern, Jun 2025 – Sep 2025. Worked on Agent-Omni for multimodal reasoning through agent-based model coordination.
+- **Amazon** (Boston, MA) — Applied Scientist Intern, May 2024 – Aug 2024. Worked on Auto Prompt (unsupervised self-improving LLM inference and hallucination detection).
+- **Shenzhen University, Institute of Computer Vision** (Shenzhen, China) — Research Assistant Intern, Jul 2021 – Jul 2022. Supervised by Prof. Linlin Shen; worked on explainable AI and CNNs (Explainable Channel Loss).
+- **ByteDance (AI Lab)** (Beijing, China) — Software Engineer Intern, Oct 2020 – Jul 2021. Worked on real-time stream audio understanding.
+
+## Selected Publications
+- [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) — Huawei Lin, Jinting Liu, Tongyan Wang, Xuyang Chen, Ruihua Shi, Zhichao Xu, Jiaxin Qin, Guoshenghui Zhao, Baijian Yang, Yingjie Victor Chen, Tan Yu, Weijie Zhao. arXiv:2611.21605, 2026. ([Code](https://github.com/huawei-lin/ViRA))
+- [MUSE-Autoskill: Self-Evolving Agents via Skill Creation, Memory, Management, and Evaluation](https://arxiv.org/abs/2605.27366) — Huawei Lin, Peng Li, Jie Song, Fuxin Jiang, Tieying Zhang. arXiv:2605.27366, 2026.
+- [LatComm: Reusable Context Compression for Latent Communication between Large Language Models](https://arxiv.org/abs/2610.26840) — Huawei Lin, Jinting Liu, Tan Yu, Weijie Zhao. arXiv:2610.26840, 2026.
+- [VTBench: Evaluating Visual Tokenizers for Autoregressive Image Generation](https://arxiv.org/abs/2505.13439) — Huawei Lin, Tong Geng, Zhaozhuo Xu, Weijie Zhao. AACL-IJCNLP 2026. ([Code](https://github.com/huawei-lin/VTBench))
+- [UniGuardian: A Unified Defense for Detecting Prompt Injection, Backdoor Attacks and Adversarial Attacks in Large Language Models](https://arxiv.org/abs/2502.13141) — Huawei Lin, Yingjie Lao, Tong Geng, Tan Yu, Weijie Zhao. AACL-IJCNLP (Findings) 2026.
+- [DMin: Scalable Training Data Influence Estimation for Diffusion Models](https://arxiv.org/abs/2412.08637) — Huawei Lin, Yingjie Lao, Weijie Zhao. CVPR (Findings) 2026.
+- [Agent-Omni: Test-Time Multimodal Reasoning via Model Coordination for Understanding Anything](https://arxiv.org/abs/2511.02834) — Huawei Lin, Yunzhi Shi, Tong Geng, Weijie Zhao, Wei Wang, Ravender Pal Singh. arXiv:2511.02834, 2025.
+- [Token-wise Influential Training Data Retrieval for Large Language Models](https://aclanthology.org/2024.acl-long.48/) — Huawei Lin, Jikai Long, Zhaozhuo Xu, Weijie Zhao. ACL 2024.
+- [Machine Unlearning in Gradient Boosting Decision Trees](https://dl.acm.org/doi/10.1145/3580305.3599420) — Huawei Lin, Jun Woo Chung, Yingjie Lao, Weijie Zhao. KDD 2023.
+
+## Honors & Academic Service
+- **Honors**: KDD 2023 Student Travel Award; Zhou Lian Scholarship (Top 0.005%, 2020); IAPR/IEEE WSB Student Travel Grant (2020); Technology Innovation Scholarship x2 (2019–2020); ACM-ICPC Medals (Silver x1, Bronze x5, 2018–2021).
+- **Reviewer**: ICML (2025–2027), ICLR (2025–2027), AAAI (2026–2027), NeurIPS (2025), KDD (2024–2026), ACL Rolling Review (2024–2026), IEEE TDSC, IEEE TCSVT, IEEE Access.
