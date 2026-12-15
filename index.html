@@ -93,6 +93,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..700&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@600&display=swap&text=%E6%9E%97%E5%8D%8E%E4%BC%9F" rel="stylesheet">
 
     <link rel="icon" href="./assets/avatar.jpg" type="image/jpeg">
 
@@ -264,10 +265,23 @@
             color: var(--text-primary);
             font-family: var(--font-sans);
             text-decoration: none;
+            display: inline-flex;
+            align-items: baseline;
+            gap: 8px;
         }
         .nav-name:hover {
             color: var(--text-primary);
             text-decoration: none;
+        }
+        .nav-name-paren {
+            font-family: var(--font-sans);
+            font-weight: 600;
+        }
+        .nav-name-zh {
+            font-family: 'Kaiti SC', 'STKaiti', 'KaiTi', 'BiauKai', 'Noto Serif SC', serif;
+            font-weight: 600;
+            font-size: 1.12rem;
+            letter-spacing: 0.04em;
         }
 
         .nav-actions {
@@ -736,7 +750,7 @@
 
 <nav class="top-nav">
     <div class="nav-content">
-        <a href="#" class="nav-name">Huawei Lin (林华伟)</a>
+        <a href="#" class="nav-name"><span>Huawei Lin</span> <span class="nav-name-paren">(<span class="nav-name-zh">林华伟</span>)</span></a>
         <div class="nav-actions">
             <a href="https://huaweilin.blog" target="_blank" rel="noopener noreferrer" class="nav-link">
                 Blog
