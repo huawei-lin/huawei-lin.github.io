@@ -48,7 +48,7 @@
                 "url": "https://huaweilin.net/",
                 "image": "https://huaweilin.net/assets/avatar.jpg",
                 "jobTitle": "Incoming Research Scientist",
-                "description": "Incoming Research Scientist at ByteDance focusing on self-evolving agents, agent memory, and agentic databases. Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT), advised by Prof. Weijie Zhao.",
+                "description": "Incoming Research Scientist at ByteDance focusing on Self-Evolving Agents, Agent Memory, and Agentic Databases. Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT), advised by Prof. Weijie Zhao.",
                 "affiliation": {
                     "@type": "Organization",
                     "name": "ByteDance"
@@ -90,7 +90,9 @@
         })();
     </script>
 
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..700&family=JetBrains+Mono:wght@400..600&display=swap" rel="stylesheet">
 
     <link rel="icon" href="./assets/avatar.jpg" type="image/jpeg">
 
@@ -122,6 +124,10 @@
             --prose-width: 720px;
             --sidebar-width: 220px;
             --page-gutter: 24px;
+            --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            --body-weight: 440;
+            --bold-weight: 650;
 
             /* Color Definitions */
             --color-arxiv: #dc2626;
@@ -134,6 +140,8 @@
 
         [data-theme="dark"] {
             color-scheme: dark;
+            --body-weight: 400;
+            --bold-weight: 600;
             --bg-color: #0d1117;
             --bg-subtle: #18202c;
             --bg-elevated: #1e2736;
@@ -160,16 +168,30 @@
             box-sizing: border-box;
         }
 
+        html {
+            scroll-behavior: smooth;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+
         body {
-            font-family: 'Plus Jakarta Sans', sans-serif;
-            font-weight: 400;
+            font-family: var(--font-sans);
+            font-weight: var(--body-weight);
             background-color: var(--bg-color);
             color: var(--text-primary);
-            line-height: 1.6;
+            line-height: 1.64;
             margin: 0;
             padding: 0;
-            font-size: 16px;
+            font-size: 15.8px;
             transition: background-color 0.18s ease, color 0.18s ease;
+        }
+
+        b, strong {
+            font-weight: var(--bold-weight);
+        }
+
+        button, input {
+            font-family: inherit;
         }
 
         /* Link Styles */
@@ -189,7 +211,7 @@
         .grid-2-col { display: grid; grid-template-columns: 1fr 1fr; gap: 40px; }
         .compact-list { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; font-size: 0.85rem; }
         .compact-list .year {
-            font-family: 'JetBrains Mono', monospace;
+            font-family: var(--font-mono);
             color: var(--text-primary);
             font-weight: 600;
         }
@@ -236,10 +258,11 @@
         }
 
         .nav-name {
-            font-size: 1.1rem;
+            font-size: 1.05rem;
             font-weight: 700;
+            letter-spacing: -0.015em;
             color: var(--text-primary);
-            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-family: var(--font-sans);
             text-decoration: none;
         }
         .nav-name:hover {
@@ -323,9 +346,11 @@
         .avatar:hover { transform: scale(1.05) rotate(2deg); }
 
         .sidebar h1 {
+            font-family: var(--font-sans);
             font-size: 1.55rem;
             font-weight: 700;
             letter-spacing: -0.02em;
+            line-height: 1.25;
             margin: 0 0 6px 0;
             color: var(--text-primary);
         }
@@ -345,7 +370,8 @@
             display: flex;
             flex-direction: column;
             gap: 8px;
-            font-size: 0.85rem;
+            font-size: 0.84rem;
+            font-weight: 500;
             text-align: left;
         }
 
@@ -362,7 +388,7 @@
         }
         .contact-list a:hover {
             color: var(--text-primary);
-            text-decoration: underline;
+            text-decoration: none;
         }
 
         .contact-icon {
@@ -414,14 +440,17 @@
         .section-header:first-of-type { margin-top: 0; }
 
         .section-title {
+            font-family: var(--font-sans);
             font-size: 1.25rem;
             font-weight: 700;
+            letter-spacing: -0.015em;
+            line-height: 1.3;
             color: var(--text-primary);
             margin: 0;
         }
 
         .subsection-title {
-            font-size: 1.3rem;
+            font-size: 1.25rem;
             padding-bottom: 6px;
             border-bottom: 1px solid var(--border-subtle);
             margin: 4px 0 10px;
@@ -460,8 +489,8 @@
         .news-item:hover { background: var(--bg-elevated); }
 
         .news-date {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.85rem;
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
             white-space: nowrap;
             color: var(--text-primary);
             font-weight: 600;
@@ -581,8 +610,8 @@
         }
 
         .exp-date {
-            font-family: 'JetBrains Mono', monospace;
-            font-size: 0.85rem;
+            font-family: var(--font-mono);
+            font-size: 0.82rem;
             color: var(--text-muted);
             font-weight: 500;
             white-space: nowrap;
@@ -809,13 +838,13 @@
 
         <div class="intro-text">
             <p>
-                I am an <b>incoming Research Scientist at ByteDance</b>, where I will work on <b>self-evolving agents, agent memory, and agentic databases</b>. I received my Ph.D. in Computing and Information Sciences from <b>Rochester Institute of Technology (RIT)</b> in 2026, advised by Prof. <a href="https://www.cs.rit.edu/~wjz/">Weijie Zhao</a>. Previously, I interned at <b>ByteDance (AI Agents)</b> and <b>Amazon (Agents &amp; Foundation Models)</b>.
+                I am an <b>incoming Research Scientist at ByteDance</b>, where I will work on <b>Self-Evolving Agents, Agent Memory, and Agentic Databases</b>. I received my Ph.D. in Computing and Information Sciences from <b>Rochester Institute of Technology (RIT)</b> in 2026, advised by Prof. <a href="https://www.cs.rit.edu/~wjz/">Weijie Zhao</a>. Previously, I interned at <b>ByteDance (AI Agents)</b> and <b>Amazon (Agents &amp; Foundation Models)</b>.
             </p>
             <p>
-                Prior to RIT, I worked as a Research Assistant at the Institute of Computer Vision (ICV), Shenzhen University, focusing on explainable AI and CNNs, supervised by Prof. <a href="https://scholar.google.com/citations?user=AZ_y9HgAAAAJ&hl=en&oi=ao">Linlin Shen</a>. I received my B.S. degree in Computer Science and Technology in July 2021.
+                Prior to RIT, I worked as a Research Assistant at the Institute of Computer Vision (ICV), Shenzhen University, focusing on Explainable AI and CNNs, supervised by Prof. <a href="https://scholar.google.com/citations?user=AZ_y9HgAAAAJ&hl=en&oi=ao">Linlin Shen</a>. I received my B.S. degree in Computer Science and Technology in July 2021.
             </p>
             <p>
-                My research focuses on <b>LLM agents</b> (self-evolving and multimodal agents), <b>reinforcement learning</b> for agents and reasoning, <b>efficient LLMs</b>, and <b>trustworthy AI</b> (AI security and training data attribution). I am always open to research collaborations, so feel free to reach out!
+                My research focuses on <b>LLM Agents</b> (Self-Evolving and Multimodal Agents), <b>Reinforcement Learning</b> for Agents and Reasoning, <b>Efficient LLMs</b>, and <b>Trustworthy AI</b> (AI Security and Training Data Attribution). I am always open to research collaborations, so feel free to reach out!
             </p>
         </div>
 

@@ -1,11 +1,11 @@
 # Huawei Lin (林华伟)
 
-> Incoming Research Scientist at ByteDance, focusing on self-evolving agents, agent memory, and agentic databases. Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT), 2026 (advised by Prof. Weijie Zhao).
+> Incoming Research Scientist at ByteDance, focusing on Self-Evolving Agents, Agent Memory, and Agentic Databases. Ph.D. in Computing and Information Sciences from Rochester Institute of Technology (RIT), 2026 (advised by Prof. Weijie Zhao).
 
 ## Overview
 - **Name**: Huawei Lin (林华伟)
 - **Current Status**: Ph.D. graduate from Rochester Institute of Technology (RIT, 2026); Incoming Research Scientist at ByteDance
-- **Research Focus**: LLM agents (self-evolving and multimodal agents), reinforcement learning for agents and reasoning, efficient LLMs, and trustworthy AI (AI security and training data attribution)
+- **Research Focus**: LLM Agents (Self-Evolving and Multimodal Agents), Reinforcement Learning for Agents and Reasoning, Efficient LLMs, and Trustworthy AI (AI Security and Training Data Attribution)
 - **Contact**: `huaweilin.cs AT gmail.com`
 - **Location**: San Jose, CA
 
