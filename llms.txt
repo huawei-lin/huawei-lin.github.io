@@ -5,7 +5,7 @@
 ## Overview
 - **Name**: Huawei Lin (林华伟)
 - **Current Status**: Ph.D. graduate from Rochester Institute of Technology (RIT, 2026); Incoming Research Scientist at ByteDance
-- **Research Focus**: LLM Agents (Self-Evolving and Multimodal Agents), Reinforcement Learning for Agents and Reasoning, Efficient LLMs, and Trustworthy AI (AI Security and Training Data Attribution)
+- **Research Focus**: Enabling machines to learn and evolve from experience, much like humans and animals — focusing on LLM Agents (Self-Evolving and Multimodal Agents), Reinforcement Learning for Agents and Reasoning, Representation Learning and World Models, and Efficient and Trustworthy AI (AI Security and Training Data Attribution)
 - **Contact**: `huaweilin.cs AT gmail.com`
 - **Location**: San Jose, CA
 
