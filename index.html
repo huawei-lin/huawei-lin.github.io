@@ -703,8 +703,8 @@
                 width: 100%;
                 position: static;
                 display: flex;
-                align-items: flex-start;
-                gap: 16px;
+                flex-direction: column;
+                gap: 14px;
                 padding: 16px 18px;
                 border-radius: 12px;
                 background: var(--card-bg);
@@ -712,12 +712,24 @@
                 box-shadow: var(--shadow-nav);
                 text-align: left;
             }
+            .sidebar-profile {
+                display: flex;
+                align-items: center;
+                gap: 14px;
+            }
             .avatar-container { flex-shrink: 0; margin-bottom: 0; }
             .avatar { width: 64px; height: 64px; border-width: 2px; }
-            .sidebar-info { min-width: 0; flex: 1; }
-            .sidebar h1 { font-size: 1.15rem; margin-bottom: 4px; }
-            .sidebar-role { font-size: 0.84rem; margin-bottom: 10px; }
-            .contact-list { width: auto; margin: 0; flex-flow: row wrap; gap: 6px 14px; }
+            .sidebar-identity { min-width: 0; flex: 1; }
+            .sidebar h1 { font-size: 1.2rem; margin-bottom: 3px; }
+            .sidebar-role { font-size: 0.84rem; margin-bottom: 0; line-height: 1.4; }
+            .contact-list {
+                width: 100%;
+                margin: 0;
+                padding-top: 12px;
+                border-top: 1px solid var(--border-subtle);
+                flex-flow: row wrap;
+                gap: 8px 16px;
+            }
 
             /* Ensure grid-2-col stacks on mobile */
             .grid-2-col { grid-template-columns: 1fr; gap: 30px; }
@@ -777,18 +789,21 @@
 <div class="container">
 
     <aside class="sidebar">
-        <div class="avatar-container">
-            <img src="./assets/avatar.jpg" alt="Huawei Lin" class="avatar">
-        </div>
-
-        <div class="sidebar-info">
-            <h1>Huawei Lin</h1>
-            <div class="sidebar-role">
-                Incoming Research Scientist<br>
-                ByteDance
+        <div class="sidebar-profile">
+            <div class="avatar-container">
+                <img src="./assets/avatar.jpg" alt="Huawei Lin" class="avatar">
             </div>
 
-            <ul class="contact-list">
+            <div class="sidebar-identity">
+                <h1>Huawei Lin</h1>
+                <div class="sidebar-role">
+                    Incoming Research Scientist<br>
+                    ByteDance
+                </div>
+            </div>
+        </div>
+
+        <ul class="contact-list">
             <li>
                 <span class="contact-icon contact-icon--location" aria-hidden="true">
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
@@ -856,8 +871,7 @@
                 </span>
                 <a href="https://drive.google.com/file/d/18xKzvnbkC4ZS7h3TAZIDJ3zHus1fwi6l/view?usp=sharing">Curriculum Vitae</a>
             </li>
-            </ul>
-        </div>
+        </ul>
     </aside>
 
     <main class="main-content">
