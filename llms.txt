@@ -26,7 +26,7 @@
 - **Amazon** (Bellevue, WA) — Applied Scientist Intern, Jun 2025 – Sep 2025. Worked on Agent-Omni for multimodal reasoning through agent-based model coordination.
 - **Amazon** (Boston, MA) — Applied Scientist Intern, May 2024 – Aug 2024. Worked on Auto Prompt (unsupervised self-improving LLM inference and hallucination detection).
 - **Shenzhen University, Institute of Computer Vision** (Shenzhen, China) — Research Assistant Intern, Jul 2021 – Jul 2022. Supervised by Prof. Linlin Shen; worked on explainable AI and CNNs (Explainable Channel Loss).
-- **ByteDance (AI Lab)** (Beijing, China) — Software Engineer Intern, Oct 2020 – Jul 2021. Worked on real-time stream audio understanding and automatic speech recognition (ASR).
+- **ByteDance (AI Lab)** (Beijing, China) — Software Engineer Intern, Oct 2020 – Jul 2021. Worked on Audio Understanding and Automatic Speech Recognition (ASR).
 
 ## Selected Publications
 - [ViRA: Toward Ultra-High-Resolution Visual Agents via Cross-Input Relative Policy Optimization](https://arxiv.org/abs/2611.21605) — Huawei Lin, Jinting Liu, Tongyan Wang, Xuyang Chen, Ruihua Shi, Zhichao Xu, Jiaxin Qin, Guoshenghui Zhao, Baijian Yang, Yingjie Victor Chen, Tan Yu, Weijie Zhao. arXiv:2611.21605, 2026. ([Code](https://github.com/huawei-lin/ViRA))
