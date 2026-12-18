@@ -41,4 +41,4 @@
 
 ## Honors & Academic Service
 - **Honors**: KDD 2023 Student Travel Award; Zhou Lian Scholarship (Top 0.005%, 2020); IAPR/IEEE WSB Student Travel Grant (2020); Technology Innovation Scholarship x2 (2019–2020); ACM-ICPC Medals (Silver x1, Bronze x5, 2018–2021).
-- **Reviewer**: ICML (2025–2027), ICLR (2025–2027), AAAI (2026–2027), NeurIPS (2025), KDD (2024–2026), ACL Rolling Review (2024–2026), IEEE TDSC, IEEE TCSVT, IEEE Access.
+- **Reviewer**: CVPR (2027), ICML (2025–2027), ICLR (2025–2027), AAAI (2026–2027), NeurIPS (2025), KDD (2024–2026), ACL Rolling Review (2024–2026), IEEE TDSC, IEEE TCSVT, IEEE Access.
